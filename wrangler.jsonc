@@ -1,0 +1,15 @@
+{
+  // Cloudflare 上的 Worker 项目名称（需与后台一致）
+  "name": "cloudfarepagedemo",
+
+  // 锁定 Cloudflare 运行环境兼容日期（建好后不用改）
+  "compatibility_date": "2026-12-09",
+
+  // 静态资源部署配置
+  "assets": {
+    // 打包产物的目录
+    "directory": "./dist",
+    // SPA 路由兜底，防止 Vue 子页面刷新 404
+    "not_found_handling": "single-page-application",
+  },
+}
